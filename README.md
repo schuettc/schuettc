@@ -4,16 +4,13 @@
 * https://github.com/schuettc/mixcraft-app
 * https://github.com/schuettc/now-playing
 * https://mixcraft.app/
-* https://fifteen-two.games/
 * https://alphabetizi.ng/
-* https://spirelink.gg/
+* https://timewalk.gg/
 
 ## Coding Processes
 * https://github.com/schuettc/dotfiles
-* https://github.com/schuettc/claude-code-plugins
-* https://muster.tools/
+* https://subaud.tools
 * https://runnerset.dev/
-* https://subaud.tools/how-i-work/
 
 ### Personal Blog
 
